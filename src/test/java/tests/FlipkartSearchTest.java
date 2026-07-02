@@ -25,8 +25,8 @@ public class FlipkartSearchTest {
 		FlipkartSearchPage searchPage = new FlipkartSearchPage(driver);
 
 		searchPage.searchProduct("iPhone 16");
-
-		Assert.assertTrue(driver.getTitle().contains("iPhone"));
+System.out.println("driver.getTitle()"+ driver.getTitle());
+		Assert.assertTrue(driver.getTitle().contains("IPhone"));
 	}
 
 	@AfterMethod
